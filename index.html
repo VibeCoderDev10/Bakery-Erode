@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baking Class Erode | Tincy Sebastian</title>
+    <link rel="icon" type="image/png" href="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/64/external-cake-bakery-flaticons-lineal-color-flat-icons-2.png">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="https://wa.me/919080240047" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md py-4 px-6 flex justify-between items-center shadow-sm">
+        <div class="flex flex-col">
+            <span class="text-xl font-bold tracking-tighter uppercase leading-none" style="color:var(--chocolate)">Baking Class Erode</span>
+            <span class="text-[10px] serif italic mt-1" style="color:var(--soft-brown)">Instructor: Tincy Sebastian</span>
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+            <a href="#courses" class="nav-link">Modules</a>
+            <a href="#theory" class="nav-link">Theory & Practical</a>
+            <a href="#contact" class="nav-cta">Contact Us</a>
+        </div>
+    </nav>
+
+    <section class="relative h-[75vh] flex items-center justify-center text-center">
+        <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&fit=crop&q=80&w=1920" 
+             class="absolute inset-0 w-full h-full object-cover" alt="Baking background">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 px-4">
+            <p class="text-white/60 text-xs uppercase tracking-widest mb-4 font-medium">Erode, Tamil Nadu</p>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 serif italic">Professional Baking Masterclass</h1>
+            <p class="text-lg text-white/85 mb-10 max-w-xl mx-auto font-light">Master the craft of baking with personalized expert guidance in Erode.</p>
+            <a href="#courses" class="bg-white px-9 py-3 rounded-full font-bold hover:bg-gray-50 transition-all hover:shadow-lg" style="color:var(--chocolate)">View Courses</a>
+        </div>
+    </section>
+
+    <section id="courses" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+            <p class="text-xs uppercase tracking-widest font-semibold mb-3" style="color:var(--soft-brown)">What You'll Learn</p>
+            <h2 class="text-4xl md:text-5xl font-bold serif">Course Modules</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div onclick="openModal('puffs')" class="module-card fade-in">
+                <div class="h-60 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=800" 
+                         class="w-full h-full object-cover" alt="Puffs and Kharis">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-1">Puffs & Kharis</h3>
+                    <span class="module-arrow">Explore module <span>→</span></span>
+                </div>
+            </div>
+
+            <div onclick="openModal('cookies')" class="module-card fade-in">
+                <div class="h-60 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&q=80&w=600" 
+                         class="w-full h-full object-cover" alt="Cookies">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-1">Cookies</h3>
+                    <span class="module-arrow">Explore module <span>→</span></span>
+                </div>
+            </div>
+
+            <div onclick="openModal('bread')" class="module-card fade-in">
+                <div class="h-60 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=600" 
+                         class="w-full h-full object-cover" alt="Bread and Bun">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-1">Bread & Bun</h3>
+                    <span class="module-arrow">Explore module <span>→</span></span>
+                </div>
+            </div>
+
+            <div onclick="openModal('cakes')" class="module-card fade-in">
+                <div class="h-60 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=600" 
+                         class="w-full h-full object-cover" alt="Frosted Cakes">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-1">Cakes & Cupcakes</h3>
+                    <span class="module-arrow">Explore module <span>→</span></span>
+                </div>
+            </div>
+
+            <div onclick="openModal('brownies')" class="module-card fade-in">
+                <div class="h-60 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=600" 
+                         class="w-full h-full object-cover" alt="Brownies">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-1">Brownies</h3>
+                    <span class="module-arrow">Explore module <span>→</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="theory" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-12 border-b pb-8 fade-in">
+                <p class="text-xs uppercase tracking-widest font-semibold mb-2" style="color:var(--soft-brown)">Curriculum</p>
+                <h2 class="text-4xl font-bold serif">Theory & Practical</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 curriculum-grid fade-in">
+                <div class="curriculum-item">Baking equipment guidance</div>
+                <div class="curriculum-item">Cake tin selection</div>
+                <div class="curriculum-item">Cake layer cutting</div>
+                <div class="curriculum-item">Baking mistakes & causes</div>
+                <div class="curriculum-item">Cake storage guidance</div>
+                <div class="curriculum-item">General Guidance</div>
+                <div class="curriculum-item">Normal butter & bakery butter guidance</div>
+                <div class="curriculum-item">Normal cake icing guidance (bakery butter cream)</div>
+                <div class="curriculum-item">How to work with food colours</div>
+                <div class="curriculum-item">Cream storage guidance</div>
+                <div class="curriculum-item">Perfect icing with transportation tips</div>
+                <div class="curriculum-item">Cake order guidance & advertising</div>
+                <div class="curriculum-item">How to work with baking powder & baking soda</div>
+                <div class="curriculum-item">Different types of brownies guidance</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-28 px-6" style="background-color:var(--cream)">
+        <div class="contact-card fade-in">
+            <div class="text-center mb-12">
+                <p class="text-xs uppercase tracking-widest font-semibold mb-3" style="color:var(--soft-brown)">Enroll Today</p>
+                <h2 class="text-4xl md:text-5xl font-bold serif italic" style="color:var(--chocolate)">Start Your Journey</h2>
+                <div class="w-12 h-0.5 mx-auto mt-5 mb-6" style="background:var(--soft-brown);opacity:0.5"></div>
+                <p class="max-w-xl mx-auto text-sm leading-relaxed" style="color:#6D5147">Enrollment is now open. Reach out to us via mobile or Instagram for fee details and batch timings.</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-center items-center gap-10 md:gap-0">
+                <div class="flex flex-col items-center text-center px-8">
+                    <div class="contact-icon-wrap">
+                        <i data-lucide="phone" style="color:var(--chocolate)" width="22" height="22"></i>
+                    </div>
+                    <p class="contact-label">Call / WhatsApp</p>
+                    <a href="tel:+919080240047" class="contact-value">+91 9080240047</a>
+                </div>
+
+                <div class="contact-divider hidden md:block"></div>
+                <div class="contact-divider md:hidden"></div>
+
+                <div class="flex flex-col items-center text-center px-8">
+                    <!-- Instagram Icon with Fix -->
+                    <div class="contact-icon-wrap" style="border: none;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" 
+                             alt="Instagram" class="w-full h-full object-cover">
+                    </div>
+                    <p class="contact-label">Follow Us</p>
+                    <a href="https://www.instagram.com/baking_class_erode" target="_blank" class="contact-value">@baking_class_erode</a>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://wa.me/919080240047" target="_blank" 
+                   class="inline-flex items-center gap-2 px-8 py-3 rounded-full font-bold text-white text-sm transition-all hover:opacity-90 hover:shadow-lg"
+                   style="background:#25D366">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-5 h-5" alt="">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-xs uppercase tracking-widest" style="color:var(--chocolate);opacity:0.45">
+        © 2026 Baking Class Erode &nbsp;•&nbsp; Erode, Tamil Nadu
+    </footer>
+
+    <div id="courseModal" class="modal" onclick="closeModal()">
+        <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden flex flex-col md:flex-row shadow-2xl" onclick="event.stopPropagation()">
+            <div class="md:w-1/2 h-64 md:h-auto">
+                <img id="modalImg" src="" class="w-full h-full object-cover" alt="">
+            </div>
+            <div class="md:w-1/2 p-10 relative flex flex-col">
+                <button onclick="closeModal()" class="absolute top-6 right-6" style="color:var(--chocolate)" aria-label="Close">
+                    <i data-lucide="x"></i>
+                </button>
+                <h3 id="modalTitle" class="text-2xl font-bold serif mb-2"></h3>
+                <p class="text-xs uppercase tracking-widest font-semibold mb-5" style="color:var(--soft-brown)">What's Included</p>
+                <div class="overflow-y-auto max-h-64 pr-2">
+                    <ul id="modalList" class="space-y-2 text-sm flex-1" style="color:#4A3028"></ul>
+                </div>
+                <a href="https://wa.me/919080240047" target="_blank" 
+                   class="mt-8 flex items-center justify-center gap-2 text-white text-sm font-bold py-3 rounded-xl transition hover:opacity-90"
+                   style="background:#25D366">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-5 h-5" alt="">
+                    Enquire on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

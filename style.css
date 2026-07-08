@@ -1,0 +1,158 @@
+:root {
+    --cream: #FFFDF5;
+    --soft-brown: #8D6E63;
+    --chocolate: #3E2723;
+    --chocolate-light: #5D4037;
+    --gold: #C8963E;
+}
+
+body { font-family: 'Poppins', sans-serif; background-color: var(--cream); color: var(--chocolate); scroll-behavior: smooth; }
+.serif { font-family: 'Playfair Display', serif; }
+.text-soft-brown { color: var(--soft-brown); }
+.text-chocolate { color: var(--chocolate); }
+.bg-chocolate { background-color: var(--chocolate); }
+.bg-cream { background-color: var(--cream); }
+
+/* WhatsApp Floating Button */
+.whatsapp-float { 
+    position: fixed; bottom: 30px; right: 30px; z-index: 100; 
+    width: 65px; height: 65px; 
+    transition: all 0.3s ease;
+}
+.whatsapp-float img { width: 100%; height: 100%; filter: drop-shadow(0 4px 12px rgba(0,0,0,0.20)); }
+.whatsapp-float:hover { transform: scale(1.1); }
+
+/* Nav */
+nav { transition: box-shadow 0.3s; }
+.nav-link {
+    position: relative;
+    color: var(--chocolate);
+    font-weight: 500;
+    font-size: 0.875rem;
+    transition: color 0.2s;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -3px; left: 0;
+    width: 0; height: 2px;
+    background: var(--soft-brown);
+    transition: width 0.25s ease;
+}
+.nav-link:hover { color: var(--soft-brown); }
+.nav-link:hover::after { width: 100%; }
+
+.nav-cta {
+    background-color: var(--chocolate);
+    color: #fff !important;
+    padding: 0.5rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 0.875rem;
+    transition: background-color 0.2s, transform 0.2s;
+    display: inline-block;
+}
+.nav-cta:hover {
+    background-color: var(--soft-brown);
+    transform: translateY(-1px);
+}
+.nav-cta::after { display: none; }
+
+/* Hero */
+.hero-overlay { background: linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, rgba(30,10,5,0.65) 100%); }
+
+/* Module Cards */
+.module-card {
+    background: #fff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(62,39,35,0.08);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.module-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(62,39,35,0.15);
+}
+.module-card img { transition: transform 0.5s ease; }
+.module-card:hover img { transform: scale(1.07); }
+.module-arrow {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 0.8rem; font-weight: 600;
+    color: var(--soft-brown);
+    transition: gap 0.2s;
+}
+.module-card:hover .module-arrow { gap: 8px; }
+
+/* Curriculum */
+.curriculum-grid { border-left: 2px solid #EEE5E0; }
+.curriculum-item {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 1.25rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.curriculum-item::before {
+    content: '';
+    position: absolute; left: -7px; top: 8px;
+    width: 12px; height: 12px;
+    background: var(--soft-brown);
+    border-radius: 50%;
+}
+
+/* Modal */
+.modal { display: none; position: fixed; inset: 0; z-index: 150; background: rgba(0,0,0,0.75); backdrop-filter: blur(6px); align-items: center; justify-content: center; padding: 20px; }
+.modal.active { display: flex; }
+
+/* Contact Section */
+.contact-card {
+    background: #fff;
+    border-radius: 40px;
+    padding: 72px 48px;
+    box-shadow: 0 12px 60px rgba(62,39,35,0.08);
+    max-width: 860px;
+    margin: 0 auto;
+}
+.contact-divider {
+    width: 1px;
+    height: 80px;
+    background: linear-gradient(to bottom, transparent, #D7CCC8, transparent);
+}
+.contact-icon-wrap {
+    width: 56px; height: 56px;
+    background: var(--cream);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1rem;
+    border: 1.5px solid #E8DDD8;
+    overflow: hidden;
+}
+.contact-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    font-weight: 700;
+    color: #9E8880;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+.contact-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--chocolate);
+    transition: opacity 0.2s;
+    line-height: 1.2;
+}
+.contact-value:hover { opacity: 0.65; }
+
+@media (max-width: 640px) {
+    .contact-card { padding: 48px 28px; border-radius: 28px; }
+    .contact-value { font-size: 1.2rem; }
+    .contact-divider { width: 60px; height: 1px; background: linear-gradient(to right, transparent, #D7CCC8, transparent); }
+}
+
+footer { border-top: 1px solid #EEE5E0; }
+
+.fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: none; }
